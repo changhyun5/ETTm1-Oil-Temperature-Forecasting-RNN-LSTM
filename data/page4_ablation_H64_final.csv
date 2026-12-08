@@ -1,0 +1,4 @@
+﻿Condition,Hidden,Layers,Dropout,Validation_MSE
+Baseline,64,2,0.2,0.016926
+w/o Depth,64,1,0.2,0.017615
+w/o Regularization,64,2,0.0,0.024809918715143913

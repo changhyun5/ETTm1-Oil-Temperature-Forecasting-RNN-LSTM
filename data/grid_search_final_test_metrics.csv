@@ -1,0 +1,2 @@
+﻿Model,Hidden_Dim,Num_Layers,Best_Epoch,Validation_MSE_Scaled,Test_MAE_C,Test_MSE_C2
+RNN,64,2,9,0.016926094066771445,0.7998242424053903,1.256391706992076

@@ -1,0 +1,2 @@
+﻿Model,Hidden_Dim,Num_Layers,Dropout,Best_Epoch,Best_Val_MSE_Scaled,Test_MAE_C,Test_MSE_C2
+VanillaRNN,32,2,0.2,10,0.01842685381776001,0.8519317068811864,1.4710895085474311
